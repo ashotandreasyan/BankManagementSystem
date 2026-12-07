@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/Users/ashotandreasyan/Documents/Codex/2026-12-04/c/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_SQL_LIB -DQT_WIDGETS_LIB -I/Users/ashotandreasyan/Documents/Codex/2026-12-04/c/build/BankManagementSystem_autogen/include -isystem /opt/homebrew/opt/qt/include/QtWidgets -iframework /opt/homebrew/opt/qt/lib -isystem /opt/homebrew/opt/qt/include/QtCore -isystem /opt/homebrew/opt/qt/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/opt/qt/include/QtGui -isystem /opt/homebrew/opt/qt/include/QtSql -std=gnu++17 -arch arm64 -idirafter /opt/homebrew/opt/qt/include -o CMakeFiles/BankManagementSystem.dir/BankManagementSystem_autogen/mocs_compilation.cpp.o -c /Users/ashotandreasyan/Documents/Codex/2026-12-04/c/build/BankManagementSystem_autogen/mocs_compilation.cpp",
+  "file": "/Users/ashotandreasyan/Documents/Codex/2026-12-04/c/build/BankManagementSystem_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/BankManagementSystem.dir/BankManagementSystem_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/Users/ashotandreasyan/Documents/Codex/2026-12-04/c/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_SQL_LIB -DQT_WIDGETS_LIB -I/Users/ashotandreasyan/Documents/Codex/2026-12-04/c/build/BankManagementSystem_autogen/include -isystem /opt/homebrew/opt/qt/include/QtWidgets -iframework /opt/homebrew/opt/qt/lib -isystem /opt/homebrew/opt/qt/include/QtCore -isystem /opt/homebrew/opt/qt/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/opt/qt/include/QtGui -isystem /opt/homebrew/opt/qt/include/QtSql -std=gnu++17 -arch arm64 -idirafter /opt/homebrew/opt/qt/include -o CMakeFiles/BankManagementSystem.dir/main.cpp.o -c /Users/ashotandreasyan/Documents/Codex/2026-12-04/c/main.cpp",
+  "file": "/Users/ashotandreasyan/Documents/Codex/2026-12-04/c/main.cpp",
+  "output": "CMakeFiles/BankManagementSystem.dir/main.cpp.o"
+}
+]

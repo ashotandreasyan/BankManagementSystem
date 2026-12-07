@@ -1,0 +1,5 @@
+/Users/ashotandreasyan/Documents/Codex/2026-12-04/c/build/CMakeFiles/BankManagementSystem.dir
+/Users/ashotandreasyan/Documents/Codex/2026-12-04/c/build/CMakeFiles/edit_cache.dir
+/Users/ashotandreasyan/Documents/Codex/2026-12-04/c/build/CMakeFiles/rebuild_cache.dir
+/Users/ashotandreasyan/Documents/Codex/2026-12-04/c/build/CMakeFiles/BankManagementSystem_autogen_timestamp_deps.dir
+/Users/ashotandreasyan/Documents/Codex/2026-12-04/c/build/CMakeFiles/BankManagementSystem_autogen.dir
